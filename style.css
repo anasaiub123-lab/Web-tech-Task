@@ -1,0 +1,133 @@
+.{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    background-color: white;
+    font-family: Arial;
+}
+
+header{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    position: sticky;
+    top: 0;
+}
+
+header h1{
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.fee-table{
+    margin: 15px auto;
+    border-collapse: collapse;
+}
+
+.fee-table th,
+.fee-table td{
+    border: 1px solid black;
+    padding: 8px 20px;
+}
+
+.fee-table th{
+    background-color:purple;
+    color: white;
+}
+
+form{
+    max-width: 560px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px black;
+}
+
+fieldset{
+    margin-bottom: 15px;
+    padding: 15px;
+    border: 2px solid teal;
+}
+
+legend{
+    font-weight: bold;
+}
+
+label,
+.group-title{
+    display: block;
+    margin: 8px 0;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid black;
+}
+
+input:focus,
+select:focus{
+    border-color: teal;
+}
+
+.radio-group input,
+.radio-group label{
+    display: inline-block;
+}
+
+.trainer-row{
+    display: flex;
+    gap: 10px;
+}
+
+.trainer-col{
+    width: 50%;
+}
+
+.agree label{
+    display: inline;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background-color: white;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: darkviolet;
+}
+
+button:disabled{
+    background-color: black;
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.error{
+    color: red;
+    font-size: 12px;
+}
+
+.final-message{
+    padding: 10px;
+    border: 2px solid purple;
+    background-color: lightpurple;
+}
+
+.final-message:empty{
+    display: none;
+}

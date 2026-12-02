@@ -1,0 +1,162 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+    <TITLE>City Gym Membership</TITLE>
+    <LINK rel="stylesheet" href="style.css">
+    <SCRIPT src="script.js" defer></SCRIPT>
+</HEAD>
+<BODY>
+
+    <HEADER>
+        <H1>City Gym Membership</H1>
+    </HEADER>
+
+    <DIV class="main-container">
+        
+        <TABLE class="fee-table">
+            <THEAD>
+                <TR>
+                 <TH>Item</TH>
+                    <TH>Fee (Taka)</TH>
+                </TR>
+            </THEAD>
+            <TBODY>
+                <TR>
+                    <TD>Monthly Plan</TD>
+                    <TD>1500</TD>
+                </TR>
+                <TR>
+                    <TD>Quarterly Plan</TD>
+                    <TD>4000</TD>
+                </TR>
+                <TR>
+                    <TD>Yearly Plan</TD>
+                    <TD>14000</TD>
+                </TR>
+                <TR>
+                    <TD>Family Add-on (each)</TD>
+                    <TD>500</TD>
+                </TR>
+            </TBODY>
+        </TABLE>
+
+        
+        <FORM onsubmit="return checkMembershipForm(event)" novalidate>
+            
+            <FIELDSET>
+                <LEGEND>Personal Details</LEGEND>
+
+                <DIV class="input-row">
+                    <LABEL for="fullName">Full Name</LABEL>
+                    <INPUT type="text" id="fullName">
+                    <DIV id="fullNameError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="age">Age</LABEL>
+                    <INPUT type="number" id="age">
+                    <DIV id="ageError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="mobile">Mobile Number</LABEL>
+                    <INPUT type="text" id="mobile">
+                    <DIV id="mobileError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="email">Email</LABEL>
+                    <INPUT type="email" id="email">
+                    <DIV id="emailError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="password">Password</LABEL>
+                    <INPUT type="password" id="password">
+                    <DIV id="passwordError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="confirmPassword">Confirm Password</LABEL>
+                    <INPUT type="password" id="confirmPassword">
+                    <DIV id="confirmPasswordError" class="error-msg"></DIV>
+                </DIV>
+            </FIELDSET>
+
+            <FIELDSET>
+                <LEGEND>Membership Plan</LEGEND>
+
+                <DIV class="input-row">
+                    <LABEL for="plan">Plan</LABEL>
+                    <SELECT id="plan">
+                        <OPTION value="Select Plan">Select Plan</OPTION>
+                        <OPTION value="Monthly">Monthly</OPTION>
+                        <OPTION value="Quarterly">Quarterly</OPTION>
+                        <OPTION value="Yearly">Yearly</OPTION>
+                    </SELECT>
+                    <DIV id="planError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="startDate">Start Date</LABEL>
+                    <INPUT type="date" id="startDate">
+                    <DIV id="startDateError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL>Workout Time</LABEL>
+                    <DIV class="radio-group">
+                        <LABEL><INPUT type="radio" name="workoutTime" value="Morning"> Morning</LABEL>
+                        <LABEL><INPUT type="radio" name="workoutTime" value="Afternoon"> Afternoon</LABEL>
+                        <LABEL><INPUT type="radio" name="workoutTime" value="Evening"> Evening</LABEL>
+                    </DIV>
+                    <DIV id="workoutTimeError" class="error-msg"></DIV>
+                </DIV>
+
+                <DIV class="trainer-container">
+                    <DIV class="input-row">
+                        <LABEL for="mainTrainer">Main Trainer</LABEL>
+                        <SELECT id="mainTrainer">
+                            <OPTION value="Select Trainer">Select Trainer</OPTION>
+                            <OPTION value="Rafi">Rafi</OPTION>
+                            <OPTION value="Mitu">Mitu</OPTION>
+                            <OPTION value="Sabbir">Sabbir</OPTION>
+                            <OPTION value="Joya">Joya</OPTION>
+                        </SELECT>
+                        <DIV id="mainTrainerError" class="error-msg"></DIV>
+                    </DIV>
+
+                    <DIV class="input-row">
+                        <LABEL for="backupTrainer">Backup Trainer</LABEL>
+                        <SELECT id="backupTrainer">
+                            <OPTION value="Select Trainer">Select Trainer</OPTION>
+                            <OPTION value="Rafi">Rafi</OPTION>
+                            <OPTION value="Mitu">Mitu</OPTION>
+                            <OPTION value="Sabbir">Sabbir</OPTION>
+                            <OPTION value="Joya">Joya</OPTION>
+                        </SELECT>
+                        <DIV id="backupTrainerError" class="error-msg"></DIV>
+                    </DIV>
+                </DIV>
+
+                <DIV class="input-row">
+                    <LABEL for="familyAddons">Family Add-ons</LABEL>
+                    <INPUT type="number" id="familyAddons" value="0">
+                    <DIV id="familyAddonsError" class="error-msg"></DIV>
+                </DIV>
+            </FIELDSET>
+
+            <DIV class="input-row">
+                <LABEL>
+                    <INPUT type="checkbox" id="termsBox" onchange="enableSubmitButton(this)"> I am medically fit to exercise and I accept the gym rules.
+                </LABEL>
+            </DIV>
+
+            <BUTTON type="submit" id="submitBtn" disabled>Join Now</BUTTON>
+            <DIV id="finalMessage" class="success-box"></DIV>
+
+        </FORM>
+    </DIV>
+
+</BODY>
+</HTML>
